@@ -1,0 +1,1 @@
+Inter e JetBrains Mono não são fontes de marca proprietárias — carregue via Google Fonts (pesos: Inter 400/500/600; JetBrains Mono 400/500). Só a Next Sphere (Black/Medium/Regular) é distribuída aqui.
